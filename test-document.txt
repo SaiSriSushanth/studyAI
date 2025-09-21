@@ -1,0 +1,13 @@
+This is a test document for StudyAI.
+
+It contains some sample text that should be extracted when uploaded.
+
+Key topics:
+- Machine Learning
+- Data Science
+- Artificial Intelligence
+- Natural Language Processing
+
+This text should appear in the extracted content and be available for analysis.
+
+End of test document.
